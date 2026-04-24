@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5">
+<title>London Cleaning Specialists | TR19 Certified Kitchen Extract Cleaning London</title>
+<meta name="description" content="TR19 certified kitchen extract, duct, canopy, fan & ventilation cleaning specialists in London. 15+ years experience. Full compliance reports & certification. Call 07901 219 611.">
+<meta name="keywords" content="TR19 cleaning London, kitchen extract cleaning London, canopy cleaning London, duct cleaning London, ventilation cleaning London, commercial kitchen compliance, fire risk reduction">
+<meta name="theme-color" content="#d4001a">
+<meta property="og:title" content="London Cleaning Specialists | TR19 Certified Kitchen Extract Cleaning">
+<meta property="og:description" content="Professional TR19 kitchen extract cleaning for restaurants, hotels & hospitals across London.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+/* ============================================
+   RESET & BASE
+   ============================================ */
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+    font-family:'Inter',system-ui,-apple-system,sans-serif;
+    background:#fff;
+    color:#0a0a0a;
+    line-height:1.6;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+    font-size:16px;
+}
+img{max-width:100%;display:block;}
+a{text-decoration:none;color:inherit;}
+button{font-family:inherit;cursor:pointer;border:none;background:none;}
+h1,h2,h3,h4{font-family:'Oswald',sans-serif;font-weight:700;letter-spacing:-0.5px;line-height:1.15;}
+
+/* ============================================
+   TOKENS
+   ============================================ */
+:root{
+    --black:#0a0a0a;
+    --dark:#151515;
+    --mid:#222;
+    --grey:#888;
+    --light:#f5f5f5;
+    --off-white:#fafafa;
+    --red:#d4001a;
+    --red-dark:#a00014;
+    --red-light:#ff2a44;
+    --white:#fff;
+    --glow:rgba(212,0,26,0.4);
+    --shadow-sm:0 2px 8px rgba(0,0,0,0.08);
+    --shadow-md:0 8px 24px rgba(0,0,0,0.12);
+    --shadow-lg:0 20px 50px rgba(0,0,0,0.15);
+    --shadow-red:0 10px 30px rgba(212,0,26,0.3);
+    --radius:4px;
+    --transition:0.35s cubic-bezier(0.4,0,0.2,1);
+    --container-w:1280px;
+}
+
+/* ============================================
+   LAYOUT UTILITIES
+   ============================================ */
+.container{max-width:var(--container-w);margin:0 auto;padding:0 clamp(16px,3vw,24px);width:100%;}
+.section{padding:clamp(60px,10vw,110px) 0;position:relative;}
+.section-head{text-align:center;max-width:760px;margin:0 auto clamp(40px,6vw,60px);}
+.eyebrow{
+    display:inline-flex;align-items:center;gap:12px;
+    color:var(--red);font-size:clamp(11px,1.3vw,13px);font-weight:700;
+    letter-spacing:4px;text-transform:uppercase;margin-bottom:16px;
+}
+.eyebrow::before,.eyebrow::after{content:'';width:24px;height:2px;background:var(--red);}
+.eyebrow.left{padding-left:0;}
+.eyebrow.left::before{display:none;}
+.title{font-size:clamp(28px,4.5vw,52px);text-transform:uppercase;margin-bottom:18px;font-weight:800;}
+.title .accent{color:var(--red);}
+.subtitle{font-size:clamp(15px,1.6vw,17px);color:#555;line-height:1.7;}
+
+/* ============================================
+   BUTTONS
+   ============================================ */
+.btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    padding:clamp(14px,1.6vw,18px) clamp(22px,3vw,36px);
+    font-weight:700;text-transform:uppercase;letter-spacing:1.5px;
+    font-size:clamp(12px,1.3vw,14px);border-radius:var(--radius);
+    transition:var(--transition);white-space:nowrap;position:relative;overflow:hidden;
+    border:2px solid transparent;cursor:pointer;
+}
+.btn i{transition:transform var(--transition);}
+.btn:hover i{transform:translateX(3px);}
+.btn-primary{background:var(--red);color:var(--white);box-shadow:var(--shadow-red);}
+.btn-primary:hover{background:var(--red-dark);transform:translateY(-3px);box-shadow:0 14px 40px var(--glow);}
+.btn-outline{background:transparent;color:var(--white);border-color:var(--white);}
+.btn-outline:hover{background:var(--white);color:var(--black);transform:translateY(-3px);}
+.btn-dark{background:var(--black);color:var(--white);}
+.btn-dark:hover{background:var(--mid);transform:translateY(-3px);box-shadow:var(--shadow-md);}
+
+/* ============================================
+   TOP BAR
+   ============================================ */
+.topbar{background:var(--black);color:var(--white);font-size:13px;padding:10px 0;border-bottom:1px solid var(--mid);}
+.topbar-inner{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;}
+.topbar-info{display:flex;gap:24px;flex-wrap:wrap;align-items:center;}
+.topbar-info span{display:inline-flex;align-items:center;gap:8px;color:#bbb;}
+.topbar-info i{color:var(--red);font-size:12px;}
+.topbar-social{display:flex;gap:14px;}
+.topbar-social a{color:#bbb;transition:color var(--transition);font-size:14px;}
+.topbar-social a:hover{color:var(--red);}
+
+/* ============================================
+   HEADER
+   ============================================ */
+.header{position:sticky;top:0;z-index:100;background:var(--white);box-shadow:0 2px 12px rgba(0,0,0,0.06);transition:box-shadow var(--transition);}
+.header.scrolled{box-shadow:var(--shadow-md);}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:20px;}
+.logo{display:flex;align-items:center;gap:12px;flex-shrink:0;}
+.logo-mark{width:44px;height:48px;flex-shrink:0;}
+.logo-mark svg{width:100%;height:100%;display:block;}
+.logo-text{display:flex;flex-direction:column;line-height:1;}
+.logo-main{font-family:'Oswald',sans-serif;font-weight:700;font-size:clamp(15px,1.5vw,18px);color:var(--black);letter-spacing:0.5px;}
+.logo-main span{color:var(--red);}
+.logo-sub{font-size:clamp(8px,0.8vw,10px);color:var(--grey);font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-top:3px;white-space:nowrap;}
+
+/* NAV DESKTOP */
+.nav{display:flex;align-items:center;gap:32px;}
+.nav-list{display:flex;gap:28px;list-style:none;align-items:center;}
+.nav-list a{font-weight:600;font-size:14px;color:var(--black);transition:color var(--transition);position:relative;padding:6px 0;}
+.nav-list a::after{content:'';position:absolute;bottom:0;left:0;width:0;height:2px;background:var(--red);transition:width var(--transition);}
+.nav-list a:hover{color:var(--red);}
+.nav-list a:hover::after{width:100%;}
+.header-cta{
+    background:var(--red);color:var(--white)!important;
+    padding:11px 20px;border-radius:var(--radius);font-weight:700;
+    text-transform:uppercase;font-size:12px;letter-spacing:1px;
+    box-shadow:0 4px 12px var(--glow);transition:var(--transition);
+}
+.header-cta::after{display:none!important;}
+.header-cta:hover{background:var(--red-dark)!important;transform:translateY(-2px);color:var(--white)!important;}
+.nav-toggle{display:none;width:40px;height:40px;align-items:center;justify-content:center;font-size:22px;color:var(--black);cursor:pointer;z-index:102;}
+.nav-toggle i:last-child{display:none;}
+.nav-toggle.active i:first-child{display:none;}
+.nav-toggle.active i:last-child{display:inline-block;}
+
+/* ============================================
+   HERO
+   ============================================ */
+.hero{
+    position:relative;
+    background:linear-gradient(135deg,rgba(10,10,10,0.94),rgba(21,21,21,0.88)),url('https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1920&q=80') center/cover;
+    color:var(--white);overflow:hidden;
+    padding:clamp(50px,8vw,90px) 0 clamp(40px,6vw,70px);
+}
+.hero::before{
+    content:'';position:absolute;top:0;right:0;width:60%;height:100%;
+    background:radial-gradient(ellipse at top right,rgba(212,0,26,0.25),transparent 60%);
+    pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;}
+.hero-badge{
+    display:inline-flex;align-items:center;gap:10px;
+    background:rgba(212,0,26,0.15);border:1px solid var(--red);
+    padding:8px 18px;border-radius:50px;
+    font-size:clamp(10px,1.2vw,12px);font-weight:700;
+    letter-spacing:2px;text-transform:uppercase;margin-bottom:24px;
+    animation:fadeInDown 0.8s ease both;
+}
+.hero-badge i{color:var(--red);}
+.hero h1{
+    font-size:clamp(32px,6vw,64px);line-height:1.05;margin-bottom:22px;
+    font-weight:800;text-transform:uppercase;letter-spacing:-1px;
+    animation:fadeInUp 0.8s 0.1s ease both;
+}
+.hero h1 .line{display:block;}
+.hero h1 .accent{color:var(--red);display:block;}
+.hero-sub{
+    font-size:clamp(15px,1.8vw,20px);color:#d5d5d5;
+    max-width:700px;margin-bottom:32px;line-height:1.55;
+    animation:fadeInUp 0.8s 0.2s ease both;
+}
+.hero-trust{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));
+    gap:12px;margin-bottom:36px;max-width:920px;
+    animation:fadeInUp 0.8s 0.3s ease both;
+}
+.trust-pill{
+    display:flex;align-items:center;gap:12px;
+    background:rgba(255,255,255,0.05);backdrop-filter:blur(10px);
+    border-left:3px solid var(--red);padding:13px 16px;
+    transition:var(--transition);
+}
+.trust-pill:hover{background:rgba(212,0,26,0.12);transform:translateX(4px);}
+.trust-pill i{color:var(--red);font-size:18px;flex-shrink:0;}
+.trust-pill span{font-weight:600;font-size:13px;}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;animation:fadeInUp 0.8s 0.4s ease both;}
+
+/* HERO STATS */
+.hero-stats{background:var(--black);border-top:2px solid var(--red);padding:clamp(20px,3vw,32px) 0;position:relative;z-index:3;}
+.hero-stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,2vw,20px);text-align:center;}
+.stat-num{font-family:'Oswald',sans-serif;font-size:clamp(24px,4vw,40px);font-weight:700;color:var(--red);line-height:1;}
+.stat-label{font-size:clamp(9px,1vw,12px);text-transform:uppercase;letter-spacing:2px;color:#aaa;margin-top:6px;font-weight:600;}
+
+/* ============================================
+   TRUST BAR
+   ============================================ */
+.trustbar{background:var(--white);padding:clamp(30px,5vw,50px) 0;border-bottom:1px solid #eee;}
+.trustbar-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:clamp(20px,3vw,30px);align-items:center;justify-items:center;}
+.trust-badge{display:flex;flex-direction:column;align-items:center;gap:10px;color:#888;font-size:10px;text-transform:uppercase;letter-spacing:2px;font-weight:700;text-align:center;transition:var(--transition);}
+.trust-badge i{font-size:clamp(28px,4vw,36px);color:var(--black);transition:var(--transition);}
+.trust-badge:hover{color:var(--red);}
+.trust-badge:hover i{color:var(--red);transform:translateY(-4px);}
+
+/* ============================================
+   SERVICES
+   ============================================ */
+.services{background:var(--light);}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:clamp(16px,2vw,24px);}
+.service-card{
+    background:var(--white);padding:clamp(28px,3vw,40px) clamp(24px,2.5vw,32px);
+    position:relative;overflow:hidden;cursor:pointer;
+    border-bottom:4px solid transparent;
+    transition:var(--transition);
+}
+.service-card::before{
+    content:'';position:absolute;inset:0;background:var(--black);
+    transform:translateY(100%);transition:transform 0.4s ease;z-index:1;
+}
+.service-card:hover{transform:translateY(-8px);border-bottom-color:var(--red);box-shadow:var(--shadow-lg);}
+.service-card:hover::before{transform:translateY(0);}
+.service-card:hover .service-name,.service-card:hover .service-desc,.service-card:hover .service-link{color:var(--white);}
+.service-card>*{position:relative;z-index:2;}
+.service-num{position:absolute;top:18px;right:22px;font-family:'Oswald',sans-serif;font-size:42px;font-weight:700;color:rgba(212,0,26,0.1);line-height:1;z-index:2;transition:color var(--transition);}
+.service-card:hover .service-num{color:rgba(255,255,255,0.1);}
+.service-icon{font-size:clamp(32px,4vw,40px);color:var(--red);margin-bottom:18px;display:inline-block;}
+.service-name{font-size:clamp(17px,2vw,21px);margin-bottom:12px;text-transform:uppercase;transition:color var(--transition);color:var(--black);}
+.service-desc{font-size:14px;color:#666;line-height:1.6;margin-bottom:18px;transition:color var(--transition);}
+.service-link{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--red);display:inline-flex;align-items:center;gap:8px;transition:gap var(--transition);}
+.service-card:hover .service-link{gap:14px;color:var(--red);}
+
+/* ============================================
+   WHY US
+   ============================================ */
+.why{background:var(--black);color:var(--white);position:relative;overflow:hidden;}
+.why::before{content:'';position:absolute;top:-150px;right:-150px;width:500px;height:500px;background:radial-gradient(circle,rgba(212,0,26,0.15),transparent 70%);}
+.why .subtitle{color:#aaa;}
+.why-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(30px,5vw,60px);align-items:center;position:relative;z-index:2;}
+.why-visual{position:relative;}
+.why-visual img{width:100%;height:clamp(300px,45vw,520px);object-fit:cover;}
+.why-badge{
+    position:absolute;bottom:-24px;right:-20px;
+    background:var(--red);color:var(--white);
+    padding:clamp(18px,2.5vw,28px) clamp(22px,3vw,32px);
+    box-shadow:var(--shadow-red);
+}
+.why-badge .n{font-family:'Oswald',sans-serif;font-size:clamp(32px,4vw,48px);font-weight:700;line-height:1;}
+.why-badge .t{font-size:clamp(10px,1.1vw,13px);text-transform:uppercase;letter-spacing:2px;margin-top:6px;font-weight:600;}
+.why-features{display:grid;gap:18px;}
+.why-feature{display:flex;gap:18px;padding:clamp(16px,2vw,22px);background:var(--dark);border-left:3px solid var(--red);transition:var(--transition);}
+.why-feature:hover{background:var(--mid);transform:translateX(6px);}
+.why-icon{flex-shrink:0;width:52px;height:52px;background:var(--red);display:flex;align-items:center;justify-content:center;color:var(--white);font-size:20px;}
+.why-text h4{font-size:clamp(15px,1.5vw,17px);margin-bottom:6px;text-transform:uppercase;}
+.why-text p{font-size:13px;color:#aaa;line-height:1.6;}
+
+/* ============================================
+   EMERGENCY STRIP
+   ============================================ */
+.emergency{background:var(--red);color:var(--white);padding:clamp(26px,4vw,40px) 0;position:relative;overflow:hidden;}
+.emergency::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent,transparent 20px,rgba(255,255,255,0.03) 20px,rgba(255,255,255,0.03) 40px);}
+.emergency-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;position:relative;z-index:2;}
+.emergency-left{display:flex;align-items:center;gap:18px;flex:1;min-width:260px;}
+.emergency-icon{font-size:clamp(28px,4vw,40px);animation:pulse 2s infinite;flex-shrink:0;}
+.emergency-text h3{font-size:clamp(17px,2.2vw,26px);text-transform:uppercase;margin-bottom:4px;}
+.emergency-text p{font-size:clamp(12px,1.3vw,14px);opacity:0.9;}
+
+/* ============================================
+   GALLERY
+   ============================================ */
+.gallery{background:var(--white);}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:clamp(14px,2vw,20px);}
+.gallery-card{position:relative;overflow:hidden;aspect-ratio:4/3;cursor:pointer;}
+.gallery-card img{width:100%;height:100%;object-fit:cover;transition:transform 0.6s ease;}
+.gallery-card:hover img{transform:scale(1.08);}
+.gallery-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.85),transparent 60%);display:flex;flex-direction:column;justify-content:flex-end;padding:20px;color:var(--white);}
+.gallery-label{font-size:10px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--red);margin-bottom:4px;}
+.gallery-title{font-family:'Oswald',sans-serif;font-size:18px;text-transform:uppercase;}
+.gallery-tag{position:absolute;top:14px;left:14px;background:var(--red);color:var(--white);padding:5px 12px;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;}
+
+/* ============================================
+   REVIEWS
+   ============================================ */
+.reviews{background:var(--light);overflow:hidden;}
+.reviews-wrap{position:relative;max-width:900px;margin:0 auto;}
+.reviews-track-outer{overflow:hidden;}
+.reviews-track{display:flex;transition:transform 0.6s cubic-bezier(0.4,0,0.2,1);}
+.review-card{min-width:100%;padding:clamp(30px,4vw,50px);background:var(--white);box-shadow:var(--shadow-lg);position:relative;border-top:4px solid var(--red);}
+.review-card::before{content:'"';position:absolute;top:10px;right:30px;font-family:'Oswald',sans-serif;font-size:clamp(80px,10vw,140px);color:var(--red);opacity:0.1;line-height:1;}
+.review-stars{color:#ffb800;font-size:clamp(15px,1.6vw,18px);margin-bottom:18px;letter-spacing:4px;}
+.review-text{font-size:clamp(15px,1.7vw,18px);line-height:1.7;color:#333;margin-bottom:24px;font-style:italic;position:relative;z-index:2;}
+.review-author{display:flex;align-items:center;gap:14px;}
+.review-avatar{width:52px;height:52px;border-radius:50%;background:var(--black);color:var(--white);display:flex;align-items:center;justify-content:center;font-family:'Oswald',sans-serif;font-size:19px;font-weight:700;flex-shrink:0;}
+.review-name{font-weight:700;font-size:15px;color:var(--black);}
+.review-role{font-size:12px;color:#777;margin-top:2px;}
+.review-dots{display:flex;justify-content:center;gap:10px;margin-top:28px;}
+.review-dot{width:10px;height:10px;border-radius:50%;background:#ccc;transition:var(--transition);cursor:pointer;border:none;padding:0;}
+.review-dot.active{background:var(--red);width:32px;border-radius:10px;}
+.google-card{display:flex;align-items:center;justify-content:center;gap:20px;margin-top:40px;padding:22px 28px;background:var(--white);max-width:540px;margin-left:auto;margin-right:auto;border:1px solid #eaeaea;flex-wrap:wrap;}
+.google-badge{display:flex;align-items:center;gap:14px;}
+.google-logo{width:40px;height:40px;flex-shrink:0;}
+.google-rating{font-weight:700;font-size:17px;}
+.google-rating .stars{color:#ffb800;margin-left:6px;}
+.google-count{font-size:12px;color:#777;}
+
+/* ============================================
+   ABOUT
+   ============================================ */
+.about{background:var(--white);}
+.about-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(30px,5vw,70px);align-items:center;}
+.about-visual{position:relative;}
+.about-visual img{width:100%;height:clamp(320px,50vw,600px);object-fit:cover;}
+.about-badge{
+    position:absolute;top:24px;left:-10px;
+    background:var(--black);color:var(--white);
+    padding:clamp(14px,2vw,22px) clamp(18px,2.5vw,28px);
+    border-left:4px solid var(--red);
+}
+.about-badge .n{font-family:'Oswald',sans-serif;font-size:clamp(28px,3.5vw,42px);font-weight:700;line-height:1;color:var(--red);}
+.about-badge .t{font-size:clamp(10px,1.1vw,12px);text-transform:uppercase;letter-spacing:2px;margin-top:6px;}
+.about-content .title{text-align:left;font-size:clamp(26px,4vw,42px);}
+.about-desc{font-size:clamp(14px,1.5vw,16px);color:#555;line-height:1.8;margin-bottom:20px;}
+.about-list{list-style:none;display:grid;gap:12px;margin-bottom:28px;}
+.about-list li{display:flex;align-items:flex-start;gap:12px;font-size:clamp(13px,1.4vw,15px);color:#333;font-weight:500;}
+.about-list i{color:var(--red);font-size:17px;margin-top:2px;flex-shrink:0;}
+
+/* ============================================
+   AREAS
+   ============================================ */
+.areas{background:var(--black);color:var(--white);position:relative;overflow:hidden;}
+.areas::before{content:'';position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=1920&q=80') center/cover;opacity:0.08;}
+.areas .subtitle{color:#aaa;}
+.areas-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:clamp(12px,1.5vw,16px);position:relative;z-index:2;}
+.area{background:var(--dark);padding:clamp(20px,2.5vw,28px) 18px;text-align:center;border:1px solid var(--mid);transition:var(--transition);cursor:pointer;}
+.area:hover{background:var(--red);border-color:var(--red);transform:translateY(-6px);box-shadow:var(--shadow-red);}
+.area i{font-size:clamp(22px,2.5vw,28px);color:var(--red);margin-bottom:10px;transition:var(--transition);}
+.area:hover i{color:var(--white);transform:scale(1.1);}
+.area span{font-family:'Oswald',sans-serif;font-size:clamp(14px,1.5vw,17px);text-transform:uppercase;font-weight:600;display:block;}
+.map-wrap{margin-top:clamp(30px,5vw,50px);position:relative;z-index:2;border:2px solid var(--red);overflow:hidden;box-shadow:var(--shadow-red);background:var(--dark);}
+.map-wrap iframe{width:100%;height:clamp(300px,40vw,450px);border:0;display:block;filter:grayscale(20%) contrast(1.05);}
+
+/* ============================================
+   FAQ
+   ============================================ */
+.faq{background:var(--light);}
+.faq-list{max-width:860px;margin:0 auto;display:grid;gap:12px;}
+.faq-item{background:var(--white);border-left:4px solid transparent;transition:var(--transition);overflow:hidden;}
+.faq-item.open{border-left-color:var(--red);box-shadow:var(--shadow-md);}
+.faq-q{padding:clamp(18px,2.2vw,24px) clamp(20px,2.5vw,28px);display:flex;justify-content:space-between;align-items:center;gap:14px;cursor:pointer;font-weight:700;font-size:clamp(14px,1.5vw,16px);color:var(--black);text-align:left;width:100%;}
+.faq-q i{color:var(--red);font-size:13px;transition:transform var(--transition);flex-shrink:0;}
+.faq-item.open .faq-q i{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height 0.5s ease;}
+.faq-item.open .faq-a{max-height:500px;}
+.faq-a p{padding:0 clamp(20px,2.5vw,28px) clamp(20px,2.5vw,26px);color:#555;line-height:1.7;font-size:clamp(13px,1.4vw,15px);}
+
+/* ============================================
+   CONTACT
+   ============================================ */
+.contact{background:var(--black);color:var(--white);position:relative;overflow:hidden;}
+.contact::before{content:'';position:absolute;top:-100px;left:-100px;width:450px;height:450px;background:radial-gradient(circle,rgba(212,0,26,0.2),transparent 70%);}
+.contact::after{content:'';position:absolute;bottom:-100px;right:-100px;width:450px;height:450px;background:radial-gradient(circle,rgba(212,0,26,0.15),transparent 70%);}
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(30px,5vw,60px);position:relative;z-index:2;align-items:start;}
+.contact-info .title{text-align:left;font-size:clamp(26px,4vw,42px);}
+.contact-intro{color:#aaa;font-size:clamp(14px,1.5vw,16px);line-height:1.7;margin-bottom:28px;}
+.contact-list{display:grid;gap:18px;}
+.contact-item{display:flex;gap:16px;align-items:center;}
+.contact-icon{width:50px;height:50px;background:var(--red);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;}
+.contact-label{font-size:11px;color:#aaa;text-transform:uppercase;letter-spacing:2px;font-weight:600;}
+.contact-value{font-size:clamp(14px,1.5vw,17px);font-weight:700;margin-top:3px;word-break:break-word;}
+.contact-form{background:var(--dark);padding:clamp(24px,3vw,44px);border:1px solid var(--mid);}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.form-group{margin-bottom:14px;}
+.form-group label{display:block;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:8px;color:#aaa;}
+.form-group input,.form-group textarea{width:100%;padding:13px 16px;background:var(--black);border:1px solid var(--mid);color:var(--white);font-family:inherit;font-size:14px;transition:border-color var(--transition);border-radius:var(--radius);}
+.form-group input:focus,.form-group textarea:focus{outline:none;border-color:var(--red);}
+.form-group textarea{resize:vertical;min-height:120px;}
+.form-submit{width:100%;padding:16px;background:var(--red);color:var(--white);font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:2px;transition:var(--transition);border-radius:var(--radius);cursor:pointer;}
+.form-submit:hover{background:var(--red-dark);transform:translateY(-2px);box-shadow:var(--shadow-red);}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+.footer{background:#050505;color:#aaa;padding:clamp(50px,8vw,80px) 0 0;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(24px,3vw,40px);margin-bottom:40px;}
+.footer-logo{display:flex;align-items:center;gap:12px;margin-bottom:18px;}
+.footer-logo .logo-main{color:var(--white);}
+.footer-about{font-size:14px;line-height:1.7;margin-bottom:22px;}
+.footer-social{display:flex;gap:10px;flex-wrap:wrap;}
+.footer-social a{width:38px;height:38px;background:var(--dark);display:flex;align-items:center;justify-content:center;color:var(--white);transition:var(--transition);border:1px solid var(--mid);}
+.footer-social a:hover{background:var(--red);border-color:var(--red);transform:translateY(-3px);}
+.footer-title{color:var(--white);font-family:'Oswald',sans-serif;font-size:17px;text-transform:uppercase;margin-bottom:20px;padding-bottom:12px;border-bottom:2px solid var(--red);display:inline-block;}
+.footer-links,.footer-contact-list{list-style:none;display:grid;gap:11px;}
+.footer-links a{font-size:13px;transition:color var(--transition);display:flex;align-items:center;gap:8px;}
+.footer-links a::before{content:'›';color:var(--red);font-weight:700;}
+.footer-links a:hover{color:var(--red);}
+.footer-contact-list li{display:flex;gap:12px;font-size:13px;align-items:flex-start;}
+.footer-contact-list i{color:var(--red);margin-top:3px;flex-shrink:0;}
+.footer-contact-list strong{color:var(--white);}
+.footer-bottom{border-top:1px solid var(--mid);padding:22px 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font-size:12px;}
+.footer-bottom a{transition:color var(--transition);}
+.footer-bottom a:hover{color:var(--red);}
+
+/* ============================================
+   FLOATING WHATSAPP
+   ============================================ */
+.wa-float{
+    position:fixed;bottom:24px;right:24px;
+    width:58px;height:58px;background:#25d366;color:var(--white);
+    border-radius:50%;display:flex;align-items:center;justify-content:center;
+    font-size:26px;box-shadow:0 8px 24px rgba(37,211,102,0.5);
+    z-index:99;transition:var(--transition);
+}
+.wa-float::before{
+    content:'';position:absolute;inset:0;border-radius:50%;
+    background:#25d366;opacity:0.5;z-index:-1;
+    animation:ping 2s cubic-bezier(0,0,0.2,1) infinite;
+}
+.wa-float:hover{transform:scale(1.1);}
+
+/* ============================================
+   ANIMATIONS
+   ============================================ */
+@keyframes fadeInUp{from{opacity:0;transform:translateY(30px);}to{opacity:1;transform:translateY(0);}}
+@keyframes fadeInDown{from{opacity:0;transform:translateY(-20px);}to{opacity:1;transform:translateY(0);}}
+@keyframes pulse{0%,100%{transform:scale(1);}50%{transform:scale(1.15);}}
+@keyframes ping{75%,100%{transform:scale(1.6);opacity:0;}}
+
+/* Scroll reveal - elements start hidden */
+[data-reveal]{opacity:0;transform:translateY(40px);transition:opacity 0.8s ease,transform 0.8s ease;}
+[data-reveal].visible{opacity:1;transform:translateY(0);}
+[data-reveal="left"]{transform:translateX(-40px);}
+[data-reveal="left"].visible{transform:translateX(0);}
+[data-reveal="right"]{transform:translateX(40px);}
+[data-reveal="right"].visible{transform:translateX(0);}
+[data-reveal].d1{transition-delay:0.1s;}
+[data-reveal].d2{transition-delay:0.2s;}
+[data-reveal].d3{transition-delay:0.3s;}
+[data-reveal].d4{transition-delay:0.4s;}
+
+/* ============================================
+   RESPONSIVE - TABLET
+   ============================================ */
+@media (max-width:1024px){
+    .nav-list{gap:22px;}
+    .nav-list a{font-size:13px;}
+    .about-badge{left:0;}
+    .why-badge{right:0;}
+}
+
+/* ============================================
+   RESPONSIVE - TABLET / SMALL DESKTOP
+   ============================================ */
+@media (max-width:900px){
+    .nav-list{
+        position:fixed;top:0;right:0;bottom:0;
+        width:min(320px,85%);background:var(--white);
+        flex-direction:column;justify-content:center;
+        padding:80px 30px 30px;gap:20px;
+        box-shadow:-20px 0 40px rgba(0,0,0,0.15);
+        transform:translateX(100%);transition:transform var(--transition);
+        z-index:101;align-items:flex-start;
+    }
+    .nav-list.open{transform:translateX(0);}
+    .nav-list a{font-size:15px;width:100%;padding:10px 0;border-bottom:1px solid #eee;}
+    .nav-list a::after{display:none;}
+    .header-cta{width:100%;text-align:center;margin-top:10px;justify-content:center;}
+    .nav-toggle{display:inline-flex;}
+    .nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.6);opacity:0;pointer-events:none;transition:opacity var(--transition);z-index:100;}
+    .nav-overlay.open{opacity:1;pointer-events:auto;}
+    body.nav-open{overflow:hidden;}
+
+    .why-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:40px;}
+    .hero-stats-grid{grid-template-columns:repeat(2,1fr);gap:24px 16px;}
+    .form-row{grid-template-columns:1fr;}
+    .emergency-inner{flex-direction:column;text-align:center;}
+    .emergency-left{justify-content:center;}
+    .about-badge{position:relative;top:0;left:0;display:inline-block;margin-bottom:16px;}
+    .about-visual{order:-1;}
+    .about-content .title{margin-top:0;}
+    .why-badge{bottom:-20px;right:0;}
+}
+
+/* ============================================
+   RESPONSIVE - MOBILE
+   ============================================ */
+@media (max-width:640px){
+    /* TOP BAR */
+    .topbar{padding:8px 0;}
+    .topbar-inner{justify-content:center;gap:10px;}
+    .topbar-info{justify-content:center;gap:14px;row-gap:4px;}
+    .topbar-info span{font-size:11px;}
+    .topbar-info .email-info{display:none;}
+    .topbar-social{display:none;}
+
+    /* HEADER */
+    .header-inner{padding:12px 0;}
+    .logo-mark{width:36px;height:40px;}
+
+    /* HERO */
+    .hero-trust{grid-template-columns:1fr;gap:10px;}
+    .hero-cta{flex-direction:column;width:100%;}
+    .hero-cta .btn{width:100%;}
+
+    /* STATS */
+    .hero-stats-grid{grid-template-columns:repeat(2,1fr);}
+
+    /* TRUST BAR */
+    .trustbar-grid{grid-template-columns:repeat(2,1fr);gap:24px;}
+
+    /* SERVICES */
+    .services-grid{grid-template-columns:1fr;}
+
+    /* WHY */
+    .why-visual img{height:280px;}
+    .why-badge{position:relative;bottom:auto;right:auto;display:inline-block;margin-top:-30px;margin-left:16px;}
+
+    /* GALLERY */
+    .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+
+    /* ABOUT */
+    .about-visual img{height:340px;}
+
+    /* AREAS */
+    .areas-grid{grid-template-columns:repeat(2,1fr);}
+
+    /* FOOTER */
+    .footer-grid{grid-template-columns:1fr 1fr;}
+    .footer-bottom{flex-direction:column;text-align:center;}
+
+    /* WA BUTTON */
+    .wa-float{width:52px;height:52px;font-size:22px;bottom:18px;right:18px;}
+}
+
+/* ============================================
+   RESPONSIVE - SMALL MOBILE
+   ============================================ */
+@media (max-width:420px){
+    .gallery-grid{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr;}
+    .areas-grid{grid-template-columns:1fr 1fr;}
+    .hero h1{font-size:30px;}
+    .title{font-size:24px;}
+    .logo-sub{display:none;}
+    .logo-main{font-size:14px;}
+    .contact-item{gap:12px;}
+    .contact-icon{width:42px;height:42px;font-size:15px;}
+    .review-card::before{display:none;}
+}
+
+@media (max-width:340px){
+    .hero-stats-grid{grid-template-columns:1fr 1fr;gap:16px 10px;}
+    .stat-num{font-size:22px;}
+    .areas-grid{grid-template-columns:1fr;}
+}
+
+/* ============================================
+   PREFERS REDUCED MOTION
+   ============================================ */
+@media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation-duration:0.01ms!important;animation-iteration-count:1!important;transition-duration:0.01ms!important;}
+    [data-reveal]{opacity:1;transform:none;}
+}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+    <div class="container topbar-inner">
+        <div class="topbar-info">
+            <span><i class="fas fa-phone"></i> 07901 219 611</span>
+            <span class="email-info"><i class="fas fa-envelope"></i> londoncleaningspecialist@gmail.com</span>
+            <span><i class="fas fa-clock"></i> 24/7 Emergency</span>
+        </div>
+        <div class="topbar-social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+    </div>
+</div>
+
+<!-- HEADER -->
+<header class="header" id="header">
+    <div class="container header-inner">
+        <a href="#home" class="logo">
+            <div class="logo-mark">
+                <svg viewBox="0 0 48 52" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M24 2 L44 10 L44 26 C44 38 35 47 24 50 C13 47 4 38 4 26 L4 10 Z" fill="#0a0a0a" stroke="#d4001a" stroke-width="2"/>
+                    <path d="M24 14 C20 18 17 22 17 28 C17 33 20 37 24 37 C28 37 31 33 31 28 C31 22 28 18 24 14 Z" fill="#d4001a"/>
+                    <path d="M24 20 C22 23 21 25 21 28 C21 30 22 32 24 32 C26 32 27 30 27 28 C27 25 26 23 24 20 Z" fill="#ffffff"/>
+                </svg>
+            </div>
+            <div class="logo-text">
+                <div class="logo-main">LONDON <span>CLEANING</span></div>
+                <div class="logo-sub">SPECIALISTS · TR19 CERTIFIED</div>
+            </div>
+        </a>
+        <nav class="nav">
+            <ul class="nav-list" id="navList">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#why">Why Us</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#areas">Areas</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact" class="header-cta"><i class="fas fa-phone"></i> Free Quote</a></li>
+            </ul>
+        </nav>
+        <button class="nav-toggle" id="navToggle" aria-label="Menu">
+            <i class="fas fa-bars"></i>
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+</header>
+<div class="nav-overlay" id="navOverlay"></div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="container hero-inner">
+        <div class="hero-badge"><i class="fas fa-shield-halved"></i> TR19 COMPLIANT · BESA ACCREDITED</div>
+        <h1>
+            <span class="line">TR19 Certified Kitchen</span>
+            <span class="line">Extract Cleaning</span>
+            <span class="accent">Specialists in London</span>
+        </h1>
+        <p class="hero-sub">Professional canopy, duct, fan & ventilation cleaning for restaurants, hotels, hospitals & commercial kitchens. Full compliance reports, certification & fire risk reduction.</p>
+        <div class="hero-trust">
+            <div class="trust-pill"><i class="fas fa-award"></i><span>15+ Years Experience</span></div>
+            <div class="trust-pill"><i class="fas fa-certificate"></i><span>TR19 Standard Cleaning</span></div>
+            <div class="trust-pill"><i class="fas fa-file-shield"></i><span>Reports + Certification</span></div>
+            <div class="trust-pill"><i class="fas fa-clock"></i><span>24/7 Emergency Call-Outs</span></div>
+            <div class="trust-pill"><i class="fas fa-fire-extinguisher"></i><span>Fire Risk Reduced</span></div>
+            <div class="trust-pill"><i class="fas fa-handshake"></i><span>Insurance Compliant</span></div>
+        </div>
+        <div class="hero-cta">
+            <a href="tel:07901219611" class="btn btn-primary"><i class="fas fa-phone-volume"></i> Call Now</a>
+            <a href="#contact" class="btn btn-outline"><i class="fas fa-file-invoice"></i> Free Quote</a>
+        </div>
+    </div>
+</section>
+
+<!-- HERO STATS -->
+<section class="hero-stats">
+    <div class="container">
+        <div class="hero-stats-grid">
+            <div><div class="stat-num" data-count="2500">0</div><div class="stat-label">Kitchens Cleaned</div></div>
+            <div><div class="stat-num" data-count="15">0</div><div class="stat-label">Years Experience</div></div>
+            <div><div class="stat-num" data-count="100">0</div><div class="stat-label">TR19 Compliant</div></div>
+            <div><div class="stat-num">24/7</div><div class="stat-label">Emergency</div></div>
+        </div>
+    </div>
+</section>
+
+<!-- TRUST BAR -->
+<section class="trustbar">
+    <div class="container trustbar-grid">
+        <div class="trust-badge" data-reveal><i class="fas fa-certificate"></i>TR19 Certified</div>
+        <div class="trust-badge" data-reveal class="d1"><i class="fas fa-shield-halved"></i>BESA Member</div>
+        <div class="trust-badge" data-reveal class="d2"><i class="fas fa-fire-extinguisher"></i>Fire Safety</div>
+        <div class="trust-badge" data-reveal class="d3"><i class="fas fa-award"></i>SafeContractor</div>
+        <div class="trust-badge" data-reveal class="d4"><i class="fas fa-hand-holding-heart"></i>Fully Insured</div>
+        <div class="trust-badge" data-reveal><i class="fas fa-star"></i>5★ Rated</div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section services" id="services">
+    <div class="container">
+        <div class="section-head" data-reveal>
+            <div class="eyebrow">Our Services</div>
+            <h2 class="title">Complete Kitchen Extract<br><span class="accent">Cleaning Solutions</span></h2>
+            <p class="subtitle">Full-service TR19 compliant cleaning for every component of your commercial ventilation system. Protecting your business from fire risks, insurance claims and council enforcement.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card" data-reveal>
+                <div class="service-num">01</div>
+                <div class="service-icon"><i class="fas fa-wind"></i></div>
+                <h3 class="service-name">TR19 Duct Cleaning</h3>
+                <p class="service-desc">Full TR19 compliant ductwork cleaning with grease thickness measurement, access panels, pre/post photos and full certification.</p>
+                <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="service-card" data-reveal class="d1">
+                <div class="service-num">02</div>
+                <div class="service-icon"><i class="fas fa-house-chimney"></i></div>
+                <h3 class="service-name">Canopy Cleaning</h3>
+                <p class="service-desc">Deep degreasing of canopies, baffles, filters and plenum areas. Removes grease build-up that causes fires and failed inspections.</p>
+                <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="service-card" data-reveal class="d2">
+                <div class="service-num">03</div>
+                <div class="service-icon"><i class="fas fa-oil-can"></i></div>
+                <h3 class="service-name">Grease Duct Cleaning</h3>
+                <p class="service-desc">Specialist removal of hardened grease deposits throughout the extract system using rotary brushes, scraping and hot wash.</p>
+                <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="service-card" data-reveal class="d3">
+                <div class="service-num">04</div>
+                <div class="service-icon"><i class="fas fa-fan"></i></div>
+                <h3 class="service-name">Ventilation Cleaning</h3>
+                <p class="service-desc">Complete ventilation hygiene — supply, extract, AHU and plant rooms — to TR19 and BS EN 15780 standards.</p>
+                <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="service-card" data-reveal>
+                <div class="service-num">05</div>
+                <div class="service-icon"><i class="fas fa-gear"></i></div>
+                <h3 class="service-name">Fan Cleaning</h3>
+                <p class="service-desc">Extract fan impellers, housings and motors thoroughly cleaned to restore airflow, efficiency and compliance.</p>
+                <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="service-card" data-reveal class="d1">
+                <div class="service-num">06</div>
+                <div class="service-icon"><i class="fas fa-filter"></i></div>
+                <h3 class="service-name">Filter Cleaning</h3>
+                <p class="service-desc">Baffle, mesh and carbon filter cleaning and replacement. Regular service programmes available to suit your schedule.</p>
+                <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="service-card" data-reveal class="d2">
+                <div class="service-num">07</div>
+                <div class="service-icon"><i class="fas fa-screwdriver-wrench"></i></div>
+                <h3 class="service-name">Fan Repair & Replacement</h3>
+                <p class="service-desc">Diagnosis, repair and full replacement of extract fans, motors, belts and bearings by qualified engineers.</p>
+                <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="service-card" data-reveal class="d3">
+                <div class="service-num">08</div>
+                <div class="service-icon"><i class="fas fa-landmark"></i></div>
+                <h3 class="service-name">Council Compliance</h3>
+                <p class="service-desc">Expert help with council enforcement notices, EHO inspections and compliance documentation to keep your kitchen operating.</p>
+                <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- WHY US -->
+<section class="section why" id="why">
+    <div class="container">
+        <div class="section-head" data-reveal>
+            <div class="eyebrow">Why Choose Us</div>
+            <h2 class="title">Clean. Compliant. <span class="accent">Certified.</span></h2>
+            <p class="subtitle">We don't just clean — we protect your business, your staff and your reputation. Every job is delivered to the highest TR19 standard.</p>
+        </div>
+        <div class="why-grid">
+            <div class="why-visual" data-reveal="left">
+                <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=800&q=80" alt="Professional TR19 kitchen extract cleaning team London">
+                <div class="why-badge">
+                    <div class="n">15+</div>
+                    <div class="t">Years of<br>Expertise</div>
+                </div>
+            </div>
+            <div class="why-features" data-reveal="right">
+                <div class="why-feature">
+                    <div class="why-icon"><i class="fas fa-fire"></i></div>
+                    <div class="why-text"><h4>Fire Safety Focused</h4><p>Grease is the #1 cause of commercial kitchen fires. We eliminate the risk at its source.</p></div>
+                </div>
+                <div class="why-feature">
+                    <div class="why-icon"><i class="fas fa-camera"></i></div>
+                    <div class="why-text"><h4>Before/After Reports</h4><p>Every inch photographed, measured and documented for total transparency.</p></div>
+                </div>
+                <div class="why-feature">
+                    <div class="why-icon"><i class="fas fa-ruler"></i></div>
+                    <div class="why-text"><h4>Grease Thickness Measurement</h4><p>Pre and post-clean deposit readings in line with TR19 Grease specification.</p></div>
+                </div>
+                <div class="why-feature">
+                    <div class="why-icon"><i class="fas fa-certificate"></i></div>
+                    <div class="why-text"><h4>Compliance Certificates</h4><p>Full TR19 certification accepted by insurers, councils and EHOs.</p></div>
+                </div>
+                <div class="why-feature">
+                    <div class="why-icon"><i class="fas fa-truck-fast"></i></div>
+                    <div class="why-text"><h4>Fast Emergency Response</h4><p>24/7 call-outs across London and the home counties. On-site within hours.</p></div>
+                </div>
+                <div class="why-feature">
+                    <div class="why-icon"><i class="fas fa-utensils"></i></div>
+                    <div class="why-text"><h4>Trusted by London's Best</h4><p>Restaurants, hotels, hospitals and FM companies across the capital rely on us.</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- EMERGENCY STRIP -->
+<section class="emergency">
+    <div class="container emergency-inner">
+        <div class="emergency-left">
+            <div class="emergency-icon"><i class="fas fa-triangle-exclamation"></i></div>
+            <div class="emergency-text">
+                <h3>Failed Your EHO or Insurance Inspection?</h3>
+                <p>24/7 emergency TR19 cleaning — on-site within hours across London.</p>
+            </div>
+        </div>
+        <a href="tel:07901219611" class="btn btn-dark"><i class="fas fa-phone-volume"></i> Call 07901 219 611</a>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section gallery">
+    <div class="container">
+        <div class="section-head" data-reveal>
+            <div class="eyebrow">Before & After</div>
+            <h2 class="title">See the <span class="accent">Difference</span></h2>
+            <p class="subtitle">Real results from real London commercial kitchens. Every job documented with full photographic evidence for your compliance records.</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-card" data-reveal>
+                <div class="gallery-tag">Before</div>
+                <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=600&q=80" alt="Before canopy cleaning London">
+                <div class="gallery-overlay">
+                    <div class="gallery-label">Restaurant · Soho</div>
+                    <div class="gallery-title">Canopy Deep Clean</div>
+                </div>
+            </div>
+            <div class="gallery-card" data-reveal class="d1">
+                <div class="gallery-tag">After</div>
+                <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&q=80" alt="After TR19 duct cleaning">
+                <div class="gallery-overlay">
+                    <div class="gallery-label">Hotel · Mayfair</div>
+                    <div class="gallery-title">Full TR19 Service</div>
+                </div>
+            </div>
+            <div class="gallery-card" data-reveal class="d2">
+                <div class="gallery-tag">Before</div>
+                <img src="https://images.unsplash.com/photo-1585155770447-2f66e2a397b5?w=600&q=80" alt="Grease duct before cleaning">
+                <div class="gallery-overlay">
+                    <div class="gallery-label">Takeaway · Shoreditch</div>
+                    <div class="gallery-title">Grease Removal</div>
+                </div>
+            </div>
+            <div class="gallery-card" data-reveal class="d3">
+                <div class="gallery-tag">After</div>
+                <img src="https://images.unsplash.com/photo-1556909114-44e3e70034e2?w=600&q=80" alt="Ventilation system after cleaning">
+                <div class="gallery-overlay">
+                    <div class="gallery-label">Care Home · Richmond</div>
+                    <div class="gallery-title">Ventilation Hygiene</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section reviews">
+    <div class="container">
+        <div class="section-head" data-reveal>
+            <div class="eyebrow">Client Reviews</div>
+            <h2 class="title">Trusted by London's<br><span class="accent">Top Commercial Kitchens</span></h2>
+            <p class="subtitle">Don't take our word for it — hear from the restaurant owners, hotel managers and facilities directors who rely on us every day.</p>
+        </div>
+        <div class="reviews-wrap" data-reveal>
+            <div class="reviews-track-outer">
+                <div class="reviews-track" id="reviewsTrack">
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">"We failed our insurance inspection and London Cleaning Specialists had us fully TR19 compliant within 48 hours. Detailed report, excellent certification — our insurer accepted it immediately. Total professionals."</p>
+                        <div class="review-author">
+                            <div class="review-avatar">JM</div>
+                            <div><div class="review-name">James Mitchell</div><div class="review-role">Ops Director · Mayfair Hotel Group</div></div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">"Outstanding service. The team arrived on time, worked overnight so we didn't lose service, and left our kitchen spotless. The before/after photos were incredibly detailed. Worth every penny."</p>
+                        <div class="review-author">
+                            <div class="review-avatar">SP</div>
+                            <div><div class="review-name">Sophia Patel</div><div class="review-role">Head Chef · Covent Garden Restaurant</div></div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">"We manage 14 commercial kitchens across London and have used London Cleaning Specialists on every one. Reliable, compliant, and their reports are the best we've ever seen. Absolute benchmark."</p>
+                        <div class="review-author">
+                            <div class="review-avatar">DR</div>
+                            <div><div class="review-name">David Roberts</div><div class="review-role">Facilities Manager · Capital FM</div></div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">"Our council issued an enforcement notice and they resolved it within 3 days. Full certification, direct liaison with the EHO, and we passed re-inspection first time. Saved our business."</p>
+                        <div class="review-author">
+                            <div class="review-avatar">AK</div>
+                            <div><div class="review-name">Amir Khan</div><div class="review-role">Owner · Shoreditch Takeaway</div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="review-dots" id="reviewDots"></div>
+        </div>
+        <div class="google-card" data-reveal>
+            <div class="google-badge">
+                <svg class="google-logo" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+                <div><div class="google-rating">4.9 <span class="stars">★★★★★</span></div><div class="google-count">Based on 127 Google reviews</div></div>
+            </div>
+            <a href="#" class="btn btn-primary" style="padding:10px 20px;font-size:11px;">Read Reviews</a>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about" id="about">
+    <div class="container about-grid">
+        <div class="about-visual" data-reveal="left">
+            <img src="https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?w=800&q=80" alt="London Cleaning Specialists TR19 team">
+            <div class="about-badge">
+                <div class="n">2,500+</div>
+                <div class="t">Successful Jobs<br>Delivered</div>
+            </div>
+        </div>
+        <div class="about-content" data-reveal="right">
+            <div class="eyebrow left">About Us</div>
+            <h2 class="title">Protecting Businesses From Fire Risks & Costly <span class="accent">Compliance Issues</span></h2>
+            <p class="about-desc">London Cleaning Specialists is a dedicated TR19 commercial kitchen extract cleaning company. For over 15 years we have helped restaurants, hotels, hospitals, care homes and facilities management companies across London stay safe, compliant and operational.</p>
+            <p class="about-desc">We are not a general cleaning company. Every member of our team is trained specifically in ventilation hygiene and TR19 Grease specification.</p>
+            <ul class="about-list">
+                <li><i class="fas fa-circle-check"></i> Experienced TR19 specialists with 15+ years in ventilation hygiene</li>
+                <li><i class="fas fa-circle-check"></i> Commercial kitchen experts across restaurants, hotels & hospitals</li>
+                <li><i class="fas fa-circle-check"></i> Full ventilation hygiene solutions from inspection to certification</li>
+                <li><i class="fas fa-circle-check"></i> Helping businesses stay compliant, insured and fire-safe</li>
+                <li><i class="fas fa-circle-check"></i> Council enforcement & EHO liaison support included</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book Free Inspection</a>
+        </div>
+    </div>
+</section>
+
+<!-- AREAS -->
+<section class="section areas" id="areas">
+    <div class="container">
+        <div class="section-head" data-reveal>
+            <div class="eyebrow">Coverage</div>
+            <h2 class="title">Areas We <span class="accent">Cover</span></h2>
+            <p class="subtitle">Serving all of London and the surrounding home counties with fast, professional TR19 certified kitchen extract cleaning.</p>
+        </div>
+        <div class="areas-grid">
+            <div class="area" data-reveal><i class="fas fa-location-dot"></i><span>London</span></div>
+            <div class="area" data-reveal><i class="fas fa-location-dot"></i><span>Hounslow</span></div>
+            <div class="area" data-reveal><i class="fas fa-location-dot"></i><span>Southall</span></div>
+            <div class="area" data-reveal><i class="fas fa-location-dot"></i><span>Slough</span></div>
+            <div class="area" data-reveal><i class="fas fa-location-dot"></i><span>Watford</span></div>
+            <div class="area" data-reveal><i class="fas fa-location-dot"></i><span>Luton</span></div>
+            <div class="area" data-reveal><i class="fas fa-location-dot"></i><span>Reading</span></div>
+            <div class="area" data-reveal><i class="fas fa-location-dot"></i><span>Guildford</span></div>
+            <div class="area" data-reveal><i class="fas fa-location-dot"></i><span>Richmond</span></div>
+            <div class="area" data-reveal><i class="fas fa-location-dot"></i><span>Kingston</span></div>
+            <div class="area" data-reveal><i class="fas fa-location-dot"></i><span>Berkshire</span></div>
+            <div class="area" data-reveal><i class="fas fa-location-dot"></i><span>Surrey</span></div>
+        </div>
+        <div class="map-wrap" data-reveal>
+            <iframe src="https://www.google.com/maps?q=London,UK&z=9&output=embed" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="Coverage Area Map"></iframe>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="section faq" id="faq">
+    <div class="container">
+        <div class="section-head" data-reveal>
+            <div class="eyebrow">FAQ</div>
+            <h2 class="title">Frequently Asked <span class="accent">Questions</span></h2>
+            <p class="subtitle">Everything you need to know about TR19 kitchen extract cleaning, compliance and our services.</p>
+        </div>
+        <div class="faq-list">
+            <div class="faq-item" data-reveal>
+                <button class="faq-q">What is TR19? <i class="fas fa-chevron-down"></i></button>
+                <div class="faq-a"><p>TR19 (formally TR19 Grease) is the BESA specification for the internal cleanliness of ventilation systems, specifically for grease-laden commercial kitchen extract systems. It sets out cleaning frequency, access requirements, cleanliness measurement, and certification — the industry benchmark accepted by insurers, councils and fire officers across the UK.</p></div>
+            </div>
+            <div class="faq-item" data-reveal>
+                <button class="faq-q">Why is canopy cleaning important? <i class="fas fa-chevron-down"></i></button>
+                <div class="faq-a"><p>Grease accumulates rapidly on canopies, filters and inside ductwork. It's extremely flammable — statistically the #1 cause of commercial kitchen fires. Regular cleaning reduces fire risk, keeps insurance valid, satisfies EHO inspections, improves air quality, and extends the life of your extract system.</p></div>
+            </div>
+            <div class="faq-item" data-reveal>
+                <button class="faq-q">How often should kitchen extract systems be cleaned? <i class="fas fa-chevron-down"></i></button>
+                <div class="faq-a"><p>TR19 recommends cleaning frequency based on usage. Heavy use (12+ hours/day): every 3 months. Medium use (6–12 hours/day): every 6 months. Light use (2–6 hours/day): every 12 months. We offer scheduled service contracts to keep you continuously compliant.</p></div>
+            </div>
+            <div class="faq-item" data-reveal>
+                <button class="faq-q">Do you provide certification? <i class="fas fa-chevron-down"></i></button>
+                <div class="faq-a"><p>Yes. Every clean is issued with a full TR19 compliance certificate, detailed post-clean report, grease thickness measurements, and comprehensive before/after photographs — accepted by all major insurers, local authorities and fire risk assessors.</p></div>
+            </div>
+            <div class="faq-item" data-reveal>
+                <button class="faq-q">How much does cleaning cost? <i class="fas fa-chevron-down"></i></button>
+                <div class="faq-a"><p>Pricing depends on kitchen size, ductwork length and accessibility, and current condition. Small restaurants start from around £450, mid-size kitchens £800–£1,500, large commercial sites quoted individually. We always offer a free no-obligation inspection and fixed written quote before any work.</p></div>
+            </div>
+            <div class="faq-item" data-reveal>
+                <button class="faq-q">Are free inspections available? <i class="fas fa-chevron-down"></i></button>
+                <div class="faq-a"><p>Absolutely. We offer free, no-obligation site inspections across London and the surrounding home counties. Our specialist will assess your system, measure grease thickness, identify compliance issues and provide a detailed written quote on the spot.</p></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+    <div class="container contact-grid">
+        <div class="contact-info" data-reveal="left">
+            <div class="eyebrow left">Contact Us</div>
+            <h2 class="title">Get Your <span class="accent">Free Quote</span> Today</h2>
+            <p class="contact-intro">Speak to a TR19 specialist today for a free, no-obligation site survey. We respond within 1 hour during business hours and offer 24/7 emergency call-outs.</p>
+            <div class="contact-list">
+                <a href="tel:07901219611" class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                    <div><div class="contact-label">Call Us</div><div class="contact-value">07901 219 611</div></div>
+                </a>
+                <a href="https://wa.me/447901219611" class="contact-item">
+                    <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                    <div><div class="contact-label">WhatsApp</div><div class="contact-value">07901 219 611</div></div>
+                </a>
+                <a href="mailto:londoncleaningspecialist@gmail.com" class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                    <div><div class="contact-label">Email</div><div class="contact-value">londoncleaningspecialist@gmail.com</div></div>
+                </a>
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div><div class="contact-label">Head Office</div><div class="contact-value">London, United Kingdom</div></div>
+                </div>
+            </div>
+        </div>
+        <form class="contact-form" action="https://formsubmit.co/londoncleaningspecialist@gmail.com" method="POST" data-reveal="right">
+            <input type="hidden" name="_subject" value="New Quote Request - London Cleaning Specialists">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="true">
+            <input type="hidden" name="_next" value="https://londoncleaningspecialist.github.io/Hello/thank-you.html">
+            <input type="text" name="_honey" style="display:none">
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" name="Name" required placeholder="John Smith">
+                </div>
+                <div class="form-group">
+                    <label>Phone</label>
+                    <input type="tel" name="Phone" required placeholder="07000 000 000">
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" name="Email" required placeholder="you@example.com">
+                </div>
+                <div class="form-group">
+                    <label>Business</label>
+                    <input type="text" name="Business" required placeholder="Your Restaurant Ltd">
+                </div>
+            </div>
+            <div class="form-group">
+                <label>Message</label>
+                <textarea name="Message" required placeholder="Tell us about your kitchen and what services you need..."></textarea>
+            </div>
+            <button type="submit" class="form-submit"><i class="fas fa-paper-plane"></i> Get Your Free Quote</button>
+        </form>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <div class="footer-logo">
+                    <div class="logo-mark">
+                        <svg viewBox="0 0 48 52" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M24 2 L44 10 L44 26 C44 38 35 47 24 50 C13 47 4 38 4 26 L4 10 Z" fill="#0a0a0a" stroke="#d4001a" stroke-width="2"/>
+                            <path d="M24 14 C20 18 17 22 17 28 C17 33 20 37 24 37 C28 37 31 33 31 28 C31 22 28 18 24 14 Z" fill="#d4001a"/>
+                            <path d="M24 20 C22 23 21 25 21 28 C21 30 22 32 24 32 C26 32 27 30 27 28 C27 25 26 23 24 20 Z" fill="#ffffff"/>
+                        </svg>
+                    </div>
+                    <div class="logo-text">
+                        <div class="logo-main">LONDON <span>CLEANING</span></div>
+                        <div class="logo-sub">SPECIALISTS · TR19</div>
+                    </div>
+                </div>
+                <p class="footer-about">London's trusted TR19 certified commercial kitchen extract cleaning specialists. Protecting restaurants, hotels, hospitals and commercial kitchens since 2010.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://wa.me/447901219611" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div>
+                <div class="footer-title">Services</div>
+                <ul class="footer-links">
+                    <li><a href="#services">TR19 Duct Cleaning</a></li>
+                    <li><a href="#services">Canopy Cleaning</a></li>
+                    <li><a href="#services">Grease Duct Cleaning</a></li>
+                    <li><a href="#services">Ventilation Cleaning</a></li>
+                    <li><a href="#services">Fan Cleaning</a></li>
+                    <li><a href="#services">Council Compliance</a></li>
+                </ul>
+            </div>
+            <div>
+                <div class="footer-title">Quick Links</div>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#why">Why Us</a></li>
+                    <li><a href="#areas">Areas</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Free Quote</a></li>
+                </ul>
+            </div>
+            <div>
+                <div class="footer-title">Contact</div>
+                <ul class="footer-contact-list">
+                    <li><i class="fas fa-phone"></i><div><strong>07901 219 611</strong><br>24/7 Line</div></li>
+                    <li><i class="fab fa-whatsapp"></i><div><strong>WhatsApp</strong><br>07901 219 611</div></li>
+                    <li><i class="fas fa-envelope"></i><div>londoncleaningspecialist@gmail.com</div></li>
+                    <li><i class="fas fa-map-marker-alt"></i><div>London & Home Counties</div></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>© 2026 London Cleaning Specialists Ltd. All rights reserved.</div>
+            <div><a href="#">Privacy</a> · <a href="#">Terms</a> · <a href="#">Cookies</a></div>
+        </div>
+    </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/447901219611" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+(function(){
+    'use strict';
+
+    // === MOBILE NAV ===
+    const toggle = document.getElementById('navToggle');
+    const navList = document.getElementById('navList');
+    const overlay = document.getElementById('navOverlay');
+    const closeNav = () => {
+        toggle.classList.remove('active');
+        navList.classList.remove('open');
+        overlay.classList.remove('open');
+        document.body.classList.remove('nav-open');
+    };
+    toggle.addEventListener('click', () => {
+        const isOpen = navList.classList.toggle('open');
+        toggle.classList.toggle('active', isOpen);
+        overlay.classList.toggle('open', isOpen);
+        document.body.classList.toggle('nav-open', isOpen);
+    });
+    overlay.addEventListener('click', closeNav);
+    navList.querySelectorAll('a').forEach(a => a.addEventListener('click', closeNav));
+
+    // === HEADER SHADOW ON SCROLL ===
+    const header = document.getElementById('header');
+    let lastY = window.scrollY;
+    window.addEventListener('scroll', () => {
+        const y = window.scrollY;
+        header.classList.toggle('scrolled', y > 20);
+        lastY = y;
+    }, { passive: true });
+
+    // === SCROLL REVEAL (Intersection Observer) ===
+    const revealEls = document.querySelectorAll('[data-reveal]');
+    if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => {
+            entries.forEach(e => {
+                if (e.isIntersecting) {
+                    e.target.classList.add('visible');
+                    io.unobserve(e.target);
+                }
+            });
+        }, { threshold: 0.12, rootMargin: '0px 0px -50px 0px' });
+        revealEls.forEach(el => io.observe(el));
+    } else {
+        revealEls.forEach(el => el.classList.add('visible'));
+    }
+
+    // === COUNTER ANIMATION ===
+    const counters = document.querySelectorAll('[data-count]');
+    const animateCount = (el) => {
+        const target = parseInt(el.dataset.count, 10);
+        const duration = 1800;
+        const start = performance.now();
+        const suffix = target >= 100 ? (target === 100 ? '%' : '+') : '+';
+        const step = (now) => {
+            const p = Math.min((now - start) / duration, 1);
+            const eased = 1 - Math.pow(1 - p, 3);
+            const val = Math.floor(eased * target);
+            el.textContent = val.toLocaleString() + (p === 1 ? suffix : '');
+            if (p < 1) requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+    };
+    if ('IntersectionObserver' in window) {
+        const co = new IntersectionObserver((entries) => {
+            entries.forEach(e => {
+                if (e.isIntersecting) {
+                    animateCount(e.target);
+                    co.unobserve(e.target);
+                }
+            });
+        }, { threshold: 0.5 });
+        counters.forEach(c => co.observe(c));
+    }
+
+    // === REVIEWS SLIDER ===
+    const track = document.getElementById('reviewsTrack');
+    const dotsContainer = document.getElementById('reviewDots');
+    const reviewCount = track.children.length;
+    let currentReview = 0;
+    let reviewTimer;
+
+    for (let i = 0; i < reviewCount; i++) {
+        const dot = document.createElement('button');
+        dot.className = 'review-dot' + (i === 0 ? ' active' : '');
+        dot.setAttribute('aria-label', 'Review ' + (i + 1));
+        dot.addEventListener('click', () => goToReview(i, true));
+        dotsContainer.appendChild(dot);
+    }
+
+    function goToReview(i, manual) {
+        currentReview = (i + reviewCount) % reviewCount;
+        track.style.transform = `translateX(-${currentReview * 100}%)`;
+        dotsContainer.querySelectorAll('.review-dot').forEach((d, idx) => {
+            d.classList.toggle('active', idx === currentReview);
+        });
+        if (manual) restartReviewTimer();
+    }
+    function restartReviewTimer() {
+        clearInterval(reviewTimer);
+        reviewTimer = setInterval(() => goToReview(currentReview + 1), 6000);
+    }
+    restartReviewTimer();
+
+    // Swipe support
+    let startX = 0;
+    track.addEventListener('touchstart', (e) => { startX = e.touches[0].clientX; }, { passive: true });
+    track.addEventListener('touchend', (e) => {
+        const dx = e.changedTouches[0].clientX - startX;
+        if (Math.abs(dx) > 50) goToReview(currentReview + (dx < 0 ? 1 : -1), true);
+    });
+
+    // === FAQ ACCORDION ===
+    document.querySelectorAll('.faq-item').forEach(item => {
+        const btn = item.querySelector('.faq-q');
+        btn.addEventListener('click', () => {
+            const isOpen = item.classList.contains('open');
+            document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+            if (!isOpen) item.classList.add('open');
+        });
+    });
+    // Open first FAQ by default
+    const firstFaq = document.querySelector('.faq-item');
+    if (firstFaq) firstFaq.classList.add('open');
+
+})();
+</script>
+
+</body>
+</html>
